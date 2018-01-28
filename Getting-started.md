@@ -82,7 +82,11 @@ Host: localhost:5000
 
 # 4. Структура Sample
 
-Under construction...
+Какой код стоит посмотреть (и почитать про его содержимое):
+* [`Controllers/ValueController.cs`](https://github.com/alex-ks/comptech-nsk-ict/blob/master/CompTech.Ict/src/CompTech.Ict.Sample/Controllers/ValuesController.cs) - контроллер ASP.NET Core, который непосредственно реализует все вышеприведённые методы
+* [`Data/ApplicationContext.cs`](https://github.com/alex-ks/comptech-nsk-ict/blob/master/CompTech.Ict/src/CompTech.Ict.Sample/Data/ApplicationContext.cs) - класс для доступа к базе данных (в примере база данных содержится в памяти) фреймворка EntityFramework Core
+* [`Models/ValueModel.cs`](https://github.com/alex-ks/comptech-nsk-ict/blob/master/CompTech.Ict/src/CompTech.Ict.Sample/Models/ValueModel.cs) - класс, который представляет запись строки таблицы базы данных
+* [`Startup.cs`](https://github.com/alex-ks/comptech-nsk-ict/blob/master/CompTech.Ict/src/CompTech.Ict.Sample/Startup.cs) - содержит различные настройки веб-сервиса. В частности, там настраивается Dependency Injection (который, к примеру, подставляет экземпляр класса ApplicationContext в конструктор контроллера)
 
 # 5. Ссылки по ASP.NET Core
 
