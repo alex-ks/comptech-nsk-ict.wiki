@@ -9,7 +9,7 @@ https://habrahabr.ru/post/50147/
 
 Для Windows желательно установить Visual Studio 2017 (Community) и .NET Core SDK. Для Linux - только SDK, редактирование кода - в любом текстовом редакторе (рекомендуется [Visual Studio Code](https://code.visualstudio.com/)).
 
-Установка .NET Core достаточно подробно расписана как для [Windows](https://www.microsoft.com/net/core#windowsvs2017), так и для [Linux](https://www.microsoft.com/net/learn/get-started/linuxubuntu) на сайте Microsoft.
+Установка .NET Core достаточно подробно расписана как для [Windows](https://www.microsoft.com/net/learn/get-started/windows), так и для [Linux](https://www.microsoft.com/net/learn/get-started/linuxubuntu) на сайте Microsoft.
 
 # 2. Установка REST-клиента
 
