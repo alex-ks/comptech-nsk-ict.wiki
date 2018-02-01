@@ -11,6 +11,13 @@ https://proglib.io/p/git-for-half-an-hour/
 - Для работы с нашим репозиторием его нужно склонировать (Удалённые репозитории -> п.3)
 - То, что в статье называется подготовкой файлов, имеет вполне устоявшийся термин - индексирование, или добавление в индекс
 
+## Unit-тесты
+
+- [Большая статья про мотивацию unit-тестирования](https://habrahabr.ru/post/169381/) (для сильных духом)
+- [Getting started по xUnit](http://xunit.github.io/docs/getting-started-dotnet-core.html)
+
+[Проект с unit-тестами](https://github.com/alex-ks/comptech-nsk-ict/tree/master/CompTech.Ict/test/CompTech.Ict.ExecutorTest) в репозитории уже настроен на использование xUnit.
+
 ## Всё остальное
 
 Все другие непонятные слова из текста ниже - обязательно гуглить!
